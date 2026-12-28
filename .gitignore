@@ -1,0 +1,6 @@
+# rsk skill symlinks are machine-specific
+.agents/skills/
+
+# tool config dirs, if ever created
+.claude/
+.opencode/
